@@ -1,0 +1,16 @@
+#!/bin/bash
+
+if [ $# -ne 1 ]; then
+  echo "Usage: filecheck_arg <name>"
+  exit 1
+fi
+
+name=$1
+
+if [ -f "$name" ]; then
+  echo "$name is a regular file"
+elif [ -d "$name" ]; then
+  echo "$name is a directory"
+else
+  echo "$name is another type of file or does not exist"
+fi

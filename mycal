@@ -1,0 +1,8 @@
+#!/bin/bash
+
+if [ $# -ne 1 ]; then
+  echo "Usage: mycal <expression>"
+  exit 1
+fi
+
+echo "Result = $(echo "$1" | bc)"
